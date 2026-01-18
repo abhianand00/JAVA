@@ -1,0 +1,12 @@
+apache-maven-3.9.6/
+target/
+*.log
+.vscode/
+.idea/
+*.class
+cmd.txt
+
+.target/
+*.jar
+.vscode/
+*.class

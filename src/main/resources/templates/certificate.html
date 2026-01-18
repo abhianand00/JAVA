@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Certificate of Completion</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+    <div class="certificate-container">
+        <div class="certificate-inner">
+            <div class="certificate-title">Certificate of Completion</div>
+
+            <div class="certificate-body">
+                This is to certify that
+                <br>
+                <span class="student-name" th:text="${certificate.name}">Student Name</span>
+                <br>
+                has successfully completed the course
+                <br>
+                <span class="course-name" th:text="${certificate.course}">Course Name</span>
+                <br>
+                on <span th:text="${#temporals.format(certificate.date, 'MMMM dd, yyyy')}">Date</span>
+            </div>
+
+            <div class="certificate-footer">
+                <div class="signature">
+                    <div class="signature-line">Date</div>
+                </div>
+                <div class="signature">
+                    <img th:src="@{/images/signature.png}" alt="" style="max-height: 50px; display:none;">
+                    <!-- Placeholder for signature image -->
+                    <div class="signature-line">Instructor Signature</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Print Button (Only visible on screen) -->
+    <div style="text-align: center; margin-top: 20px; position: fixed; bottom: 20px; width: 100%;">
+        <button onclick="window.print()" style="width: auto; padding: 10px 20px;">Print Certificate</button>
+        <a href="/" style="margin-left: 20px; text-decoration: none; color: #007bff;">Create New</a>
+    </div>
+
+</body>
+
+</html>

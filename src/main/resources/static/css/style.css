@@ -1,0 +1,145 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+}
+
+input[type="text"],
+input[type="date"] {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Ensures padding doesn't increase width */
+}
+
+button {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Certificate Styles */
+.certificate-container {
+    width: 800px;
+    height: 600px;
+    padding: 20px;
+    text-align: center;
+    border: 10px solid #787878;
+    position: relative;
+    background: #fff; /* Ensure white background for printing */
+    box-sizing: border-box;
+    margin: 20px auto; 
+}
+
+.certificate-inner {
+    width: 100%;
+    height: 100%;
+    border: 2px solid #787878;
+    box-sizing: border-box;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.certificate-title {
+    font-size: 50px;
+    font-family: 'Georgia', serif;
+    font-weight: bold;
+    color: #333;
+}
+
+.certificate-body {
+    font-size: 20px;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.student-name {
+    font-size: 30px;
+    font-weight: bold;
+    border-bottom: 2px solid #333;
+    display: inline-block;
+    min-width: 300px;
+    margin: 0 10px;
+}
+
+.course-name {
+    font-weight: bold;
+    color: #007bff;
+}
+
+.certificate-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    padding: 0 50px;
+}
+
+.signature {
+    text-align: center;
+}
+
+.signature-line {
+    border-top: 1px solid #333;
+    width: 200px;
+    margin-top: 50px;
+    padding-top: 5px;
+}
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    .certificate-container, .certificate-container * {
+        visibility: visible;
+    }
+    .certificate-container {
+        position: absolute;
+        left: 0;
+        top: 0;
+        margin: 0;
+        border: 5px solid #787878; /* Simpler border for print */
+    }
+}
