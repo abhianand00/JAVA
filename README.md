@@ -7,7 +7,6 @@ This project produces certificates based on user input. It uses Spring Boot with
 
 ## Project Structure
 ```
-```
 src
 └── main
     ├── java
